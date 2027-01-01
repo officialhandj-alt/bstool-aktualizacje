@@ -1,7 +1,7 @@
 {
- "build": 45,
- "name": "EXORIGO-BSTOOL 15.1",
- "notes": "- Sprzęt na sklepie: filtry jako rozwijane listy (Stan, Kondycja, Typ, Właściciel) z liczbami, a urządzenia pogrupowane wg typu – dotknij typ, aby rozwinąć.\n- Kolejka: przycisk 🏢 Firma – okno z zaznaczaniem jednej lub kilku firm (Pepco, Netto, Rituals…).",
+ "build": 46,
+ "name": "EXORIGO-BSTOOL 15.2",
+ "notes": "- Sprzęt na sklepie: filtry jako rozwijane listy i grupy wg typu; Kolejka: filtr firm z zaznaczaniem.\n- Nowe intro w klimacie neonowego miasta nad oceanem: zachód słońca, palmy, auto serwisowe na nadmorskiej drodze, migoczący neon EXORIGO-BSTOOL i „ZLECENIE WYKONANE”.",
  "file": "EXORIGO-BSTOOL-update.bin",
  "size": 26567764
 }
