@@ -1,7 +1,7 @@
 {
- "build": 35,
- "name": "EXORIGO-BSTOOL 13.4",
- "notes": "- Naprawione usuwanie pozycji i „Wyczyść” w zapotrzebowaniu; zapotrzebowanie jest teraz osobnym modułem nad skanerem.\n- Normatyw, Mój stan i Części rozwijasz bezpośrednio nad „Moje tickety” (z podsumowaniem w nagłówku).\n- Ostatni zakończony task: numer, nazwa i godzina powrotu/zakończenia – także na górze panelu SD.\n- Przy tickecie nowe ikony: otwórz w SD i trasa (w kolorach aplikacji); historię ticketu można zwijać.\n- Mój stan: liczby przy filtrach zmieniają się razem z wybranym filtrem.",
+ "build": 36,
+ "name": "EXORIGO-BSTOOL 14.0",
+ "notes": "- Normatyw w nagłówku odświeża się sam: procent, czas wykonany/zakładany (h) i premia.\n- Czerwony licznik CRITICAL – liczba ticketów Critical w kolejce grupy; dotknięcie otwiera SD.\n- Pod ticketami wyszukiwarka sprzętu w CMDB (nr seryjny / unikalny / nazwa), jak we wtyczce.\n- Nowe intro: deszcz kodu i serwisant kontra awarie w zwolnionym tempie.",
  "file": "EXORIGO-BSTOOL-update.bin",
- "size": 26532876
+ "size": 26533904
 }
