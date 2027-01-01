@@ -1,7 +1,7 @@
 {
- "build": 42,
- "name": "EXORIGO-BSTOOL 14.6",
- "notes": "- Przy numerze ticketu dzielnica Warszawy (np. 📍 Mokotów), a poza Warszawą – miasto.\n- Czytelniejsze karty ticketów: kolorowy pasek priorytetu, sklep pogrubiony, znaczniki TRT (kolor wg % czasu), wizyta, serwisant, status.\n- Gdy nie jesteś zalogowany do SD: CRITICAL, KOLEJKA i ostatni task chowają się, pokazuje się „Zaloguj się”.",
+ "build": 43,
+ "name": "EXORIGO-BSTOOL 14.7",
+ "notes": "- Rozwinięty ticket → 🖥 Sprzęt na sklepie: cały sprzęt sklepu z CMDB (jak „Show location CIs in CMDB”), z filtrami Stan / Kondycja / Typ / Właściciel i wyszukiwarką. Dotknięcie = otwórz w SD, przytrzymanie = kopiuj S/N.",
  "file": "EXORIGO-BSTOOL-update.bin",
- "size": 26567176
+ "size": 26567536
 }
