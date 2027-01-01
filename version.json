@@ -1,7 +1,7 @@
 {
- "build": 34,
- "name": "EXORIGO-BSTOOL 13.3",
- "notes": "- Zapotrzebowanie: w rozwiniętym tickecie wpisujesz, czego potrzebujesz, i „Dodaj” – od razu trafia do listy dla logistyki.\n- Ostatni task w jednej czytelnej linii: numer i Powrót (albo Zakończony, gdy nie ma powrotu).\n- Rozwijanie ticketu ikoną ⌄ zamiast napisu.",
+ "build": 35,
+ "name": "EXORIGO-BSTOOL 13.4",
+ "notes": "- Naprawione usuwanie pozycji i „Wyczyść” w zapotrzebowaniu; zapotrzebowanie jest teraz osobnym modułem nad skanerem.\n- Normatyw, Mój stan i Części rozwijasz bezpośrednio nad „Moje tickety” (z podsumowaniem w nagłówku).\n- Ostatni zakończony task: numer, nazwa i godzina powrotu/zakończenia – także na górze panelu SD.\n- Przy tickecie nowe ikony: otwórz w SD i trasa (w kolorach aplikacji); historię ticketu można zwijać.\n- Mój stan: liczby przy filtrach zmieniają się razem z wybranym filtrem.",
  "file": "EXORIGO-BSTOOL-update.bin",
- "size": 26532892
+ "size": 26532876
 }
