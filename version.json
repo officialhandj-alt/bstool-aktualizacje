@@ -1,7 +1,7 @@
 {
- "build": 37,
- "name": "EXORIGO-BSTOOL 14.1",
- "notes": "- CRITICAL przy nazwie EXORIGO-BSTOOL; dotknięcie otwiera listę ticketów Critical (z opisem, historią, trasą).\n- Wyszukiwarkę sprzętu CMDB można zwinąć.\n- Panel SD: przycisk ✍ Teksty – gotowe teksty, które wpisują się w dotknięte pole (przytrzymaj tekst, żeby go zmienić/usunąć, ＋ Nowy).\n- Panel SD: przybliżanie palcami oraz przyciski − / +.",
+ "build": 38,
+ "name": "EXORIGO-BSTOOL 14.2",
+ "notes": "- Gotowe teksty w panelu SD (✍ Teksty) w Twoich kategoriach: np. Drukarka fiskalna → Wymiana MF, pod spodem pełny opis (kilka zdań lub myślniki), który wkleja się w całości.\n- Bez przykładowych tekstów – tworzysz własne: ＋ Kategoria, ＋ Tekst, przytrzymanie = edycja/usunięcie.",
  "file": "EXORIGO-BSTOOL-update.bin",
  "size": 26550424
 }
