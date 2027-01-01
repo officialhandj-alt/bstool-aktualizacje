@@ -1,7 +1,7 @@
 {
- "build": 38,
- "name": "EXORIGO-BSTOOL 14.2",
- "notes": "- Gotowe teksty w panelu SD (✍ Teksty) w Twoich kategoriach: np. Drukarka fiskalna → Wymiana MF, pod spodem pełny opis (kilka zdań lub myślniki), który wkleja się w całości.\n- Bez przykładowych tekstów – tworzysz własne: ＋ Kategoria, ＋ Tekst, przytrzymanie = edycja/usunięcie.",
+ "build": 39,
+ "name": "EXORIGO-BSTOOL 14.3",
+ "notes": "- Ustawienia → Gotowe teksty: dodawanie, zmiana i usuwanie kategorii i tekstów.\n- Panel SD: przytrzymaj palcem puste pole tekstowe – pojawi się menu gotowych tekstów (kategoria → tekst).\n- Normatyw: po zmianie miesiąca strzałkami nagłówek paska też pokazuje ten miesiąc.",
  "file": "EXORIGO-BSTOOL-update.bin",
- "size": 26550424
+ "size": 26550452
 }
