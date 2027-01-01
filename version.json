@@ -1,0 +1,7 @@
+{
+ "build": 31,
+ "name": "EXORIGO-BSTOOL 13.1",
+ "notes": "- Aktualizacje bez logowania: Ustawienia → Sprawdź aktualizacje; nowa wersja pokaże się też sama przy starcie.\n- Mój stan: filtry In Stock / In Transit, Working / Defective.\n- Mój SD w żółtym kafelku ticketów; przeciągnij w dół = odśwież.\n- Dotknięcie ticketu pokazuje jego opis.",
+ "file": "EXORIGO-BSTOOL-update.bin",
+ "size": 26531860
+}
