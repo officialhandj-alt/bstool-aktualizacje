@@ -1,7 +1,7 @@
 {
- "build": 40,
- "name": "EXORIGO-BSTOOL 14.4",
- "notes": "- Gotowe teksty: przejrzysta lista – kategorie rozwijane jak foldery, przy każdej kategorii i tekście ✎ (zmień) i 🗑 (usuń), przyciski ＋ Dodaj tekst / ＋ Nowa kategoria.\n- W panelu SD (✍ Teksty albo przytrzymanie pustego pola) to samo okno – dotknięcie tekstu wkleja go.\n- Nagłówek Normatywu w dwóch liniach – nic się nie rozjeżdża.",
+ "build": 41,
+ "name": "EXORIGO-BSTOOL 14.5",
+ "notes": "- Obok CRITICAL żółty licznik KOLEJKA – cała kolejka grupy.\n- Dotknięcie otwiera przeglądarkę ticketów (Pending, In Progress, Resolved) z filtrami: status, priorytet (Critical, High…), serwisant (też nieprzypisane), TRT (po terminie, dziś, do wybranej daty, bez TRT) i wyszukiwarką; sortowanie po najbliższym TRT.",
  "file": "EXORIGO-BSTOOL-update.bin",
- "size": 26550452
+ "size": 26567120
 }
