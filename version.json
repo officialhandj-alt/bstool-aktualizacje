@@ -1,7 +1,7 @@
 {
- "build": 33,
- "name": "EXORIGO-BSTOOL 13.2",
- "notes": "- 🌐 przy tickecie pokazuje najpierw trasę w Google Maps – nawigację włączasz sam przyciskiem Start.\n- Rozwinięty ticket: pod opisem historia – co było zrobione (taski, ruchy sprzętu, komentarze).\n- Na górze: Ostatni task – godzina zakończenia i powrotu (z Task Acceptances).\n- 📦 Zapotrzebowanie: w tickecie dodajesz, czego potrzebujesz; lista „NR TICKETU | potrzeba” na ekranie głównym, Kopiuj wszystko do Teams (numer jako link).",
+ "build": 34,
+ "name": "EXORIGO-BSTOOL 13.3",
+ "notes": "- Zapotrzebowanie: w rozwiniętym tickecie wpisujesz, czego potrzebujesz, i „Dodaj” – od razu trafia do listy dla logistyki.\n- Ostatni task w jednej czytelnej linii: numer i Powrót (albo Zakończony, gdy nie ma powrotu).\n- Rozwijanie ticketu ikoną ⌄ zamiast napisu.",
  "file": "EXORIGO-BSTOOL-update.bin",
- "size": 26532896
+ "size": 26532892
 }
