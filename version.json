@@ -1,7 +1,7 @@
 {
- "build": 43,
- "name": "EXORIGO-BSTOOL 14.7",
- "notes": "- Rozwinięty ticket → 🖥 Sprzęt na sklepie: cały sprzęt sklepu z CMDB (jak „Show location CIs in CMDB”), z filtrami Stan / Kondycja / Typ / Właściciel i wyszukiwarką. Dotknięcie = otwórz w SD, przytrzymanie = kopiuj S/N.",
+ "build": 44,
+ "name": "EXORIGO-BSTOOL 15.0",
+ "notes": "- Paski postępu przy wczytywaniu: tickety, kolejka (z licznikiem stron i adresów), Critical, sprzęt na sklepie, normatyw/stan/części, wyszukiwarka CMDB, opis ticketu.\n- Nowe intro: lot przez tunel warp, błysk, tysiące cząsteczek składają się w logo EXORIGO-BSTOOL, fala uderzeniowa i ikony serwisu na orbicie.",
  "file": "EXORIGO-BSTOOL-update.bin",
- "size": 26567536
+ "size": 26567764
 }
