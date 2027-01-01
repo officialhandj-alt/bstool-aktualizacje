@@ -1,7 +1,7 @@
 {
- "build": 39,
- "name": "EXORIGO-BSTOOL 14.3",
- "notes": "- Ustawienia → Gotowe teksty: dodawanie, zmiana i usuwanie kategorii i tekstów.\n- Panel SD: przytrzymaj palcem puste pole tekstowe – pojawi się menu gotowych tekstów (kategoria → tekst).\n- Normatyw: po zmianie miesiąca strzałkami nagłówek paska też pokazuje ten miesiąc.",
+ "build": 40,
+ "name": "EXORIGO-BSTOOL 14.4",
+ "notes": "- Gotowe teksty: przejrzysta lista – kategorie rozwijane jak foldery, przy każdej kategorii i tekście ✎ (zmień) i 🗑 (usuń), przyciski ＋ Dodaj tekst / ＋ Nowa kategoria.\n- W panelu SD (✍ Teksty albo przytrzymanie pustego pola) to samo okno – dotknięcie tekstu wkleja go.\n- Nagłówek Normatywu w dwóch liniach – nic się nie rozjeżdża.",
  "file": "EXORIGO-BSTOOL-update.bin",
  "size": 26550452
 }
